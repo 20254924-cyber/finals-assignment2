@@ -1,0 +1,220 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f7fb;
+}
+
+header, footer {
+    background: #8b0000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+h2 {
+    text-align: center;
+    color: #8b0000;
+}
+
+section {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+img {
+    display: block;
+    margin: 10px auto;
+    width: 350px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food-item, .tourist-spots p {
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+}
+
+footer a {
+    color: #ffd85c;
+    text-decoration: none;
+}
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f7fb;
+}
+
+header, footer {
+    background: #ff7f00;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+h2 {
+    text-align: center;
+    color: #ff7f00;
+}
+
+section {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+img {
+    display: block;
+    margin: 10px auto;
+    width: 350px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food-item, .tourist-spots p {
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+}
+
+footer a {
+    color: #ffe9b3;
+    text-decoration: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    text-align: center; 
+}
+
+header {
+    background: #1e90ff;
+    color: white;
+    padding: 20px;
+    font-size: 1.5em;
+}
+
+img {
+    display: block;
+    margin: 10px auto; 
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+h2 {
+    color: #1e90ff;
+    margin-top: 30px;
+}
+
+.food-item {
+    margin: 20px auto;
+    padding: 10px;
+    max-width: 700px;
+    text-align: center;
+}
+
+footer {
+    background: #1e90ff;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    text-align: center; 
+}
+
+header {
+    background: #1e90ff;
+    color: white;
+    padding: 20px;
+    font-size: 1.5em;
+}
+
+img {
+    display: block;
+    margin: 10px auto; 
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #1e90ff;
+    margin-top: 30px;
+}
+
+
+.food-item {
+    margin: 20px auto;
+    padding: 10px;
+    max-width: 700px;
+    text-align: center; 
+}
+
+footer {
+    background: #1e90ff;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background: #228B22;
+    color: white;
+    padding: 20px;
+    font-size: 1.5em;
+}
+
+img {
+    display: block;
+    margin: 10px auto;
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #228B22;
+    margin-top: 30px;
+}
+
+.food-item {
+    margin: 20px auto;
+    padding: 10px;
+    max-width: 700px;
+    text-align: center;
+}
+
+footer {
+    background: #228B22;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
